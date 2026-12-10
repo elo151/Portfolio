@@ -8,12 +8,13 @@
     <style>
         figure {
             border: 2px solid rgb(255, 255, 255);
-            width: 150px;
+            width: 400px;
             margin: auto;
         }
 
         img {
-            width: 95%;
+            width: 50px;
+            margin: auto;
         }
 
         section {
@@ -154,7 +155,7 @@
 
         main ul li a {
             display: grid;
-            grid-area: "nom" "titulé" "coordo" "form" "experiences" "savoirs-et" "savoirs-fai";
+            grid-template-areas: "nom" "titulé" "coordo" "form" "experiences" "savoirs-et" "savoirs-fai";
             gap: 1px;
             border: 2px solid rgb(254, 254, 254);
 
@@ -167,7 +168,7 @@
             justify-content: space-around;
             align-items: center;
             list-style: none;
-            padding: 20x;
+            padding: 20px;
             margin: 10px;
             border-radius: 10px;
         }
@@ -204,8 +205,135 @@
             grid-template-columns: repeat(2, 1fr);
             gap: 10px;
         }
-    </style>
 
+        section h3 {
+            display: inline-block;
+            width: fit-content;
+            justify-self: center;
+            grid-column: 1 / -1;
+
+            padding: 10px 20px;
+            margin: 10px auto;
+
+            text-align: center;
+            background-color: rgb(255, 170, 149);
+            color: white;
+            border-radius: 20px;
+            box-sizing: border-box;
+        }
+
+        .contenu {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .contenu section {
+            display: block;
+            background-color: white;
+            border: 2px solid salmon;
+            border-radius: 20px;
+            padding: 20px;
+            width: auto;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .contenu section h3 {
+            display: table;
+            margin: 0 auto 15px;
+            padding: 10px 20px;
+            background-color: rgb(255, 170, 149);
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+        }
+
+
+
+        #Galerie {
+            display: block;
+            width: fit-content;
+            max-width: calc(100% - 40px);
+            margin: 30px auto;
+            padding: 20px;
+
+            background: white;
+            border: 2px solid salmon;
+            border-radius: 20px;
+            box-sizing: border-box;
+        }
+
+
+        #Galerie h3 {
+            display: table;
+            margin: 0 auto 25px;
+            padding: 10px 20px;
+        }
+
+        .galerie {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 15px;
+
+            width: 100%;
+            overflow-x: auto;
+            padding: 10px;
+            box-sizing: border-box;
+
+            margin: auto;
+            scroll-behavior: smooth;
+        }
+
+
+        .galerie img {
+            flex: 0 0 180px;
+            width: 180px;
+            height: 190px;
+            object-fit: cover;
+
+            border: 2px solid salmon;
+            border-radius: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        section img {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            margin: 10px auto;
+        }
+
+
+        /* Centrer les éléments du menu */
+        nav ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+
+            list-style: none;
+            padding: 10px;
+            margin: 0;
+        }
+
+        /* Agrandir les textes du menu */
+        nav ul li a {
+            font-size: 1rem;
+            font-weight: bold;
+            text-decoration: none;
+
+            padding: 10px 15px;
+            display: inline-block;
+            text-align: center;
+        }
+    </style>
 
 
 </head>
@@ -214,14 +342,12 @@
 <body>
     <main>
         <h1>ACCEUIL ☼</h1>
-
     </main>
+
     <header>
         <h1>Mon portfolio ☾</h1>
-        <figure style="border: 2px solid white; width: 150px">
-            <img src="Images/photo_perso.jpg" alt="photo cocker" style="width: 145px" />
-
-
+        <figure style="border: 2px solid white; width: 405px">
+            <img src="Images/aslo.jpeg" alt="aslo" style="width: 400px">
 
 
 
@@ -229,46 +355,47 @@
         </figure>
         <nav>
             <ul>
-                <a href="index.html">Acceuil</a>
-                <a href="projets.html">Projets</a>
-                <a href="cv.html">CV</a>
-                <a href="https://www.univ-littoral.fr/">ULCO</a>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projet</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="https://www.univ-littoral.fr/">ULCO</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="https://www.univ-littoral.fr/">ULCO</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <nav>
-            <ul>
-                <li><a href="#Experiences"> Expériences professionelles</a></li>
-                <li><a href="#Nom">Elodie Playe</a></li>
-                <li><a href="#Titulé"> Formation Assistance Design Graphique</a></li>
-                <li><a href="#Coordo"> Coordonnées</a></li>
-                <li><a href="#Form"> Formation</a></li>
-                <li><a href="#Savoirs-Et"> Savoirs-Etre</a></li>
-                <li><a href="#Savoirs-FA"> Savoirs-Faire</a></li>
 
-            </ul>
-        </nav>
-    </main>
+    <nav>
+        <ul>
+            <li><a href="#Experiences"> Expériences professionelles</a></li>
+            <li><a href="#Nom">Elodie Playe</a></li>
+            <li><a href="#Titulé"> Formation Assistance Design Graphique</a></li>
+            <li><a href="#Coordo"> Coordonnées</a></li>
+            <li><a href="#Form"> Formation</a></li>
+            <li><a href="#Savoirs-Et"> Savoirs-Etre</a></li>
+            <li><a href="#Savoirs-FA"> Savoirs-Faire</a></li>
+
+        </ul>
+    </nav>
 
 
-    <main>
+    <div class="contenu">
+
         <section id="Nom">
-            <h3>Elodie Playe</h3>
-
+            <h2>Elodie Playe</h2>
         </section>
 
-        <section id="Titulé">
-            -Formation Assistance Design Graphique-
+
+        <section id="Titule">
+            <h2>Mon portfolio</h2>
         </section>
 
 
         <section id="Coordo">
             <h3>Coordonnées</h3>
-            <img src="images/chien telephone.jpg" alt="Ma photo" width="150">
+            <img src="images/chientelephone.jpg" alt="Ma photo" width="150">
             <ul>
-
                 <li>25 ans</li>
                 <li>258 rue Dolain, 62100 Calais</li>
                 <li>06.26.35.59.88</li>
@@ -291,18 +418,21 @@
         <section id="Expériences">
             <h3>Expériences professionnelles</h3>
             <img src="images/experience.png" alt="Ma photo" width="150">
+            <h3>Mode</h3>
             <ul>
-                <h3>Fleuriste Calais- Marck - 2021/2022</h3>
-                Stages - Soraya Flor et Au Bouquet Parfumé
+                <li>Stages d'études - Hurtrel Sarl, Pressing Jacquard et Repass' Retouches</li>
                 <li>Créations de bouquets et compositions</li>
                 <li>Entretien florale</li>
-                <h3>Mode Calais-Marck- 2018/2019</h3>
-                Stages d’études - Hurtrel Sarl, Pressing Jacquard et Repass’Retouches
+            </ul>
+
+            <h3>Mode Calais-Marck- 2018/2019</h3>
+            <ul>
+                <li>Stages d’études - Hurtrel Sarl, Pressing Jacquard et Repass’Retouches</li>
                 <li>Entretien de la dentelle</li>
                 <li>Couture</li>
                 <li>Repassage</li>
                 <li>Créations</li>
-
+            </ul>
         </section>
 
         <section id="Savoirs-Et">
@@ -327,14 +457,34 @@
             </ul>
 
         </section>
-        <img src="Images/minilop.jpg" alt="photo minilop" style="width: 150px" />
-        <img src="Images/bain.jpeg" alt="photo bain" style="width: 150px" />
+
+    </div>
+
+
+    <section id="Galerie">
+        <h3>Ma galerie photos</h3>
+
+        <div class="galerie">
+            <img src="Images/1.png" alt="concert recto">
+            <img src="Images/3.png" alt="concert verso">
+            <img src="Images/2.png" alt="concert 2 recto">
+            <img src="Images/4.png" alt="concert 2 verso">
+            <img src="Images/astrëa.png" alt="convention illustration">
+            <img src="Images/jobfestaffiche.png" alt="affiche job fest">
+            <img src="Images/jobfestverso.png" alt="affiche job fest verso">
+            <img src="Images/jobest.png" alt="job fest post">
+            <img src="Images/OctobreRose.png" alt="otobre rose">
+            <img src="Images/portrait.png" alt="portrait photoshop">
+            <img src="Images/camping.jpg" alt="camping photoshop">
+            <img src="Images/futur.png" alt="futur photoshop">
+        </div>
 
 
 
+    </section>
 
-        <footer>
-            <p>&copy; 2023 Mon portfolio. Tous droits réservés."</p>
-        </footer>
+    <footer>
+        <p>&copy; 2023 Mon portfolio. Tous droits réservés."</p>
+    </footer>
 
 </html>
